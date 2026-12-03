@@ -1,0 +1,232 @@
+/* Registration Page */
+
+body{
+    margin:0;
+    padding:0;
+    font-family:Arial, Helvetica, sans-serif;
+    background:#0d1117;
+    color:white;
+}
+
+/* Form Container */
+
+#registrationForm{
+
+    width:60%;
+    margin:40px auto;
+    background:#161b22;
+    padding:30px;
+    border-radius:12px;
+    box-shadow:0 0 15px rgba(0,255,255,0.3);
+
+}
+
+/* Heading */
+
+.event-section h1{
+
+    text-align:center;
+    color:#00e5ff;
+    margin-bottom:10px;
+
+}
+
+.event-section p{
+
+    text-align:center;
+    color:#c9d1d9;
+
+}
+
+/* Labels */
+
+label{
+
+    display:block;
+    margin-top:15px;
+    margin-bottom:6px;
+    font-weight:bold;
+    color:#58a6ff;
+
+}
+
+/* Input Fields */
+
+input,
+select{
+
+    width:100%;
+    padding:12px;
+    border-radius:8px;
+    border:1px solid #30363d;
+    background:#21262d;
+    color:white;
+    font-size:16px;
+    box-sizing:border-box;
+
+}
+
+input:focus,
+select:focus{
+
+    border:2px solid #00e5ff;
+    outline:none;
+
+}
+
+/* Buttons */
+
+button{
+
+    margin-top:25px;
+    padding:12px 25px;
+    border:none;
+    border-radius:8px;
+    font-size:16px;
+    cursor:pointer;
+    transition:0.3s;
+
+}
+
+/* Proceed Button */
+
+button:first-of-type{
+
+    background:#00c853;
+    color:white;
+
+}
+
+button:first-of-type:hover{
+
+    background:#00a844;
+
+}
+
+/* Reset Button */
+
+button:last-of-type{
+
+    background:#e53935;
+    color:white;
+    margin-left:15px;
+
+}
+
+button:last-of-type:hover{
+
+    background:#c62828;
+
+}
+
+/* Contact Cards */
+
+.card-container{
+
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+    margin-top:30px;
+
+}
+
+.card{
+
+    background:#161b22;
+    padding:20px;
+    width:280px;
+    border-radius:10px;
+    text-align:center;
+    box-shadow:0 0 10px rgba(255,255,255,0.1);
+
+}
+
+.card i{
+
+    color:#00e5ff;
+    margin-bottom:15px;
+
+}
+
+.card a{
+
+    color:#58a6ff;
+    text-decoration:none;
+
+}
+
+.card a:hover{
+
+    color:#00e5ff;
+
+}
+
+/* Footer */
+
+footer{
+
+    background:#010409;
+    padding:25px;
+    text-align:center;
+    margin-top:40px;
+
+}
+
+.footer-container h2{
+
+    color:#00e5ff;
+
+}
+
+.footer-container p{
+
+    color:#c9d1d9;
+
+}
+
+.social-icons a{
+
+    color:white;
+    font-size:28px;
+    margin:0 12px;
+    transition:0.3s;
+
+}
+
+.social-icons a:hover{
+
+    color:#00e5ff;
+
+}
+
+/* Responsive Design */
+
+@media(max-width:768px){
+
+#registrationForm{
+
+    width:90%;
+
+}
+
+.card{
+
+    width:90%;
+
+}
+
+button{
+
+    width:100%;
+    margin-top:15px;
+
+}
+
+button:last-of-type{
+
+    margin-left:0;
+
+}
+
+}

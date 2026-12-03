@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Portal | EUPHORIA 2K27</title>
+    <link rel="stylesheet" href="login.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+    <div class="login-container" style="box-shadow: 0 0 35px rgba(255, 79, 167, 0.25); border-color: rgba(255, 79, 167, 0.15);">
+        <div class="logo" style="color: #ff4fa7; text-shadow: 0 0 15px rgba(255, 79, 167, 0.4);">
+            <i class="fa-solid fa-user-shield"></i>
+        </div>
+        <h1 style="color: #ff4fa7; text-shadow: 0 0 10px rgba(255, 79, 167, 0.3);">Admin Portal</h1>
+        <h3>EUPHORIA 2K27 Dashboard</h3>
+        
+        <div id="loginForm">
+            <input type="email" id="adminEmail" placeholder="Administrator Email" required>
+            <input type="password" id="adminPassword" placeholder="Password" required>
+            <button onclick="adminLogin()" style="background: linear-gradient(45deg, #ff4fa7, #ff758c); box-shadow: 0 0 20px rgba(255, 79, 167, 0.35); border-radius: 35px; border: none; padding: 15px; width: 100%; color: white; font-size: 18px; font-weight: 600; cursor: pointer; transition: .4s;">
+                <i class="fa-solid fa-right-to-bracket"></i> Login as Admin
+            </button>
+            <p>
+                Student or Participant? 
+                <a href="login.html" style="color: #ff4fa7; font-weight: 600; text-decoration: none;">Student Login</a>
+            </p>
+        </div>
+    </div>
+    <script src="admin_login.js"></script>
+</body>
+</html>

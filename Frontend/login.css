@@ -1,0 +1,240 @@
+/* ===================================
+   GOOGLE FONT
+=================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+/* ===================================
+   BODY
+=================================== */
+
+body{
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:
+    linear-gradient(rgba(8,15,30,.75),rgba(8,15,30,.75)),
+    url("images/login-bg.jpg");
+
+    background-size:cover;
+
+    background-position:center;
+
+    background-repeat:no-repeat;
+
+}
+
+/* ===================================
+   LOGIN BOX
+=================================== */
+
+.login-container{
+
+    width:420px;
+
+    padding:45px;
+
+    background:rgba(15,23,42,.82);
+
+    backdrop-filter:blur(18px);
+
+    border-radius:25px;
+
+    border:1px solid rgba(255,255,255,.08);
+
+    box-shadow:0 0 35px rgba(0,229,255,.25);
+
+    text-align:center;
+
+    transition:.4s;
+
+}
+
+.login-container:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:0 0 45px rgba(0,229,255,.45);
+
+}
+
+/* ===================================
+   LOGO
+=================================== */
+
+.logo{
+
+    font-size:70px;
+
+    margin-bottom:15px;
+
+}
+
+/* ===================================
+   TITLE
+=================================== */
+
+.login-container h1{
+
+    color:#00E5FF;
+
+    font-size:34px;
+
+    margin-bottom:8px;
+
+}
+
+.login-container h3{
+
+    color:#CBD5E1;
+
+    font-weight:400;
+
+    margin-bottom:30px;
+
+}
+
+/* ===================================
+   INPUTS
+=================================== */
+
+input,
+select{
+
+    width:100%;
+
+    padding:15px;
+
+    margin:14px 0;
+
+    border-radius:12px;
+
+    border:1px solid rgba(255,255,255,.08);
+
+    background:#1E293B;
+
+    color:white;
+
+    font-size:16px;
+
+    outline:none;
+
+    transition:.3s;
+
+}
+
+input::placeholder{
+
+    color:#94A3B8;
+
+}
+
+input:focus,
+select:focus{
+
+    border-color:#00E5FF;
+
+    box-shadow:0 0 18px rgba(0,229,255,.35);
+
+}
+
+/* ===================================
+   BUTTON
+=================================== */
+
+button{
+
+    width:100%;
+
+    padding:15px;
+
+    margin-top:18px;
+
+    border:none;
+
+    border-radius:35px;
+
+    background:linear-gradient(45deg,#00E5FF,#2563EB);
+
+    color:white;
+
+    font-size:18px;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.4s;
+
+}
+
+button:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:0 0 30px rgba(0,229,255,.5);
+
+}
+
+/* ===================================
+   LINKS
+=================================== */
+
+p{
+
+    margin-top:25px;
+
+    color:#CBD5E1;
+
+}
+
+p a{
+
+    color:#00E5FF;
+
+    text-decoration:none;
+
+    font-weight:600;
+
+}
+
+p a:hover{
+
+    text-decoration:underline;
+
+}
+
+/* ===================================
+   RESPONSIVE
+=================================== */
+
+@media(max-width:480px){
+
+.login-container{
+
+    width:90%;
+
+    padding:30px;
+
+}
+
+.login-container h1{
+
+    font-size:28px;
+
+}
+
+}

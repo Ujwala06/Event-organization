@@ -1,0 +1,523 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Admin Dashboard | EUPHORIA 2K27</title>
+
+<link rel="stylesheet" href="script.css">
+
+
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<header>
+
+<nav class="navbar">
+
+<h2>EUPHORIA 2K27 - Admin Dashboard</h2>
+
+<ul>
+
+<li><a href="index.html">Home</a></li>
+
+<li><a href="registration.html">Registration</a></li>
+
+<li><a href="payment.html">Payment</a></li>
+
+<li><a href="#contact">Contact</a></li>
+
+<li><a href="#" onclick="localStorage.clear(); window.location.href='admin_login.html';">Logout</a></li>
+
+</ul>
+
+</nav>
+
+</header>
+
+<section class="event-section">
+
+<h1 align="center">
+
+<i class="fas fa-user-shield"></i>
+
+Admin Dashboard
+
+</h1>
+
+<p align="center">
+
+Welcome Administrator! Manage all event registrations and events from here.
+
+</p>
+
+<!-- Dynamic Tab Selectors -->
+<div class="tab-container" style="display: flex; justify-content: center; gap: 20px; margin: 35px auto 15px auto; max-width: 600px;">
+    <button id="btn-registrations" onclick="switchSection('registrations')" style="flex: 1; padding: 12px 20px; font-size: 1.1rem; border-radius: 12px; cursor: pointer; transition: all 0.3s; background: linear-gradient(45deg,#ff4fa7,#ff758c); color: white; border: none; font-weight: 600;">
+        <i class="fas fa-users"></i> Registrations
+    </button>
+    <button id="btn-events" onclick="switchSection('events')" style="flex: 1; padding: 12px 20px; font-size: 1.1rem; border-radius: 12px; cursor: pointer; transition: all 0.3s; background: rgba(255,255,255,0.05); color: #ccc; border: 1px solid rgba(255,255,255,0.1); font-weight: 600;">
+        <i class="fas fa-calendar-alt"></i> Events
+    </button>
+</div>
+
+<div id="registrations-section">
+<div class="dashboard-cards">
+
+<div class="dashboard-card">
+
+<i class="fas fa-users fa-3x"></i>
+
+<h2 id="totalStudents">150</h2>
+
+<p>Total Registrations</p>
+
+</div>
+
+<div class="dashboard-card">
+
+<i class="fas fa-calendar-check fa-3x"></i>
+
+<h2>8</h2>
+
+<p>Total Events</p>
+
+</div>
+
+<div class="dashboard-card">
+
+<i class="fas fa-money-check-alt fa-3x"></i>
+
+<h2 id="paidStudents">132</h2>
+
+<p>Successful Payments</p>
+
+</div>
+
+<div class="dashboard-card">
+
+<i class="fas fa-clock fa-3x"></i>
+
+<h2 id="pendingStudents">18</h2>
+
+<p>Pending Payments</p>
+
+</div>
+
+</div>
+
+<h2 align="center">
+
+Registered Students
+
+</h2>
+
+<table class="admin-table">
+
+<thead>
+
+<tr>
+
+<th>S.No</th>
+
+<th>Name</th>
+
+<th>Registration No</th>
+
+<th>Department</th>
+
+<th>Event</th>
+
+<th>Payment</th>
+
+</tr>
+
+</thead>
+
+<tbody id="studentTable">
+
+<tr>
+
+<td>1</td>
+
+<td>Rahul Sharma</td>
+
+<td>22BCE1001</td>
+
+<td>CSE</td>
+
+<td>Project Expo</td>
+
+<td style="color:limegreen;">Paid</td>
+
+</tr>
+
+<tr>
+
+<td>2</td>
+
+<td>Priya Reddy</td>
+
+<td>22BEC1034</td>
+
+<td>ECE</td>
+
+<td>Vibe Coding</td>
+
+<td style="color:limegreen;">Paid</td>
+
+</tr>
+
+<tr>
+
+<td>3</td>
+
+<td>Arjun Kumar</td>
+
+<td>22BIT1015</td>
+
+<td>IT</td>
+
+<td>Treasure Hunt</td>
+
+<td style="color:orange;">Pending</td>
+
+</tr>
+
+<tr>
+
+<td>4</td>
+
+<td>Meghana</td>
+
+<td>22BAI1080</td>
+
+<td>AIML</td>
+
+<td>Movie Mania</td>
+
+<td style="color:limegreen;">Paid</td>
+
+</tr>
+        <tr>
+
+            <td>5</td>
+
+            <td>Vignesh</td>
+
+            <td>22BME1025</td>
+
+            <td>Mechanical</td>
+
+            <td>E-Sports</td>
+
+            <td style="color:orange;">Pending</td>
+
+        </tr>
+
+        <tr>
+
+            <td>6</td>
+
+            <td>Sneha</td>
+
+            <td>22BCE1040</td>
+
+            <td>CSE</td>
+
+            <td>Ideathon</td>
+
+            <td style="color:limegreen;">Paid</td>
+
+        </tr>
+
+    </tbody>
+
+</table>
+
+<br><br>
+
+<div style="text-align:center;">
+
+<input type="text"
+
+id="searchStudent"
+
+placeholder="Search Student..."
+
+style="padding:10px; width:250px; border-radius:8px;">
+
+<button onclick="searchStudent()">
+
+<i class="fas fa-search"></i>
+
+Search
+
+</button>
+
+<button onclick="downloadReport()">
+
+<i class="fas fa-download"></i>
+
+Download Report
+
+</button>
+
+<button onclick="window.location.href='index.html'">
+
+<i class="fas fa-home"></i>
+
+Back to Home
+
+</button>
+
+</div>
+
+</div> <!-- registrations-section close -->
+
+<!-- ================= EVENTS MANAGEMENT SECTION ================= -->
+<div id="events-section" style="display:none;">
+    <div style="display: flex; justify-content: space-between; align-items: center; margin: 25px auto; max-width: 1200px; padding: 0 20px;">
+        <h2 style="margin: 0; color: #fff; font-size: 2rem;"><i class="fas fa-calendar-check" style="color: #ff4fa7;"></i> Managed Symposium Events</h2>
+        <button onclick="openAddEventModal()" style="width: auto; padding: 12px 25px; border-radius: 8px; background: linear-gradient(45deg, #00E5FF, #2563EB); color: white; border: none; font-weight: 600; cursor: pointer; display: inline-flex; align-items: center; gap: 8px; transition: all 0.3s;">
+            <i class="fas fa-plus-circle"></i> Add New Event
+        </button>
+    </div>
+    
+    <table class="admin-table">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Image</th>
+                <th>Title</th>
+                <th>Category</th>
+                <th>Venue</th>
+                <th>Fee</th>
+                <th>Available Seats</th>
+                <th>Status</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody id="eventsTableBody">
+            <!-- Dynamically populated events -->
+        </tbody>
+    </table>
+</div>
+
+<!-- Contact Section -->
+
+<section id="contact" class="event-section">
+
+<h2 align="center">Contact Us</h2>
+
+<div class="card-container">
+
+<div class="card">
+
+<i class="fas fa-map-marker-alt fa-3x"></i>
+
+<h3>Venue</h3>
+
+<p>
+
+<a href="https://maps.google.com/?q=VIT+Vellore" target="_blank">
+
+VIT Vellore
+
+</a>
+
+</p>
+
+</div>
+
+<div class="card">
+
+<i class="fas fa-phone fa-3x"></i>
+
+<h3>Phone</h3>
+
+<p>
+
+<a href="tel:+919876543210">
+
++91 9876543210
+
+</a>
+
+</p>
+
+</div>
+
+<div class="card">
+
+<i class="fas fa-envelope fa-3x"></i>
+
+<h3>Email</h3>
+
+<p>
+
+<a href="mailto:euphoria2k27@vit.ac.in">
+
+euphoria2k27@vit.ac.in
+
+</a>
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<div class="footer-container">
+
+<h2>EUPHORIA 2K27</h2>
+
+<p>
+
+Organized by the Department of Computer Science and Engineering
+
+</p>
+
+<p>
+
+VIT Vellore
+
+</p>
+
+<div class="social-icons">
+
+<a href="https://www.facebook.com/VITuniversity/" target="_blank">
+
+<i class="fab fa-facebook"></i>
+
+</a>
+
+<a href="https://www.instagram.com/vellore_vit/" target="_blank">
+
+<i class="fab fa-instagram"></i>
+
+</a>
+
+<a href="https://www.linkedin.com/school/vellore-institute-of-technology/" target="_blank">
+
+<i class="fab fa-linkedin"></i>
+
+</a>
+
+<a href="https://www.youtube.com/@VITUniversity" target="_blank">
+
+<i class="fab fa-youtube"></i>
+
+</a>
+
+</div>
+
+<hr>
+
+<p>
+
+© 2027 EUPHORIA 2K27 | All Rights Reserved.
+
+</p>
+
+</div>
+
+</footer>
+
+<!-- Event Add/Edit Modal -->
+<div id="eventModal" class="modal-overlay" style="display:none; position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.65); backdrop-filter: blur(8px); z-index: 10000; justify-content: center; align-items: center; padding: 20px; box-sizing: border-box;">
+    <div class="modal-card" style="background: rgba(15,23,42,0.96); border: 1px solid rgba(255,255,255,0.1); border-radius: 20px; box-shadow: 0 0 35px rgba(255, 79, 167, 0.25); width: 100%; max-width: 550px; max-height: 90vh; overflow-y: auto; padding: 35px; box-sizing: border-box; position: relative;">
+        
+        <span onclick="closeEventModal()" style="position: absolute; top: 15px; right: 20px; font-size: 24px; color: #aaa; cursor: pointer; transition: color 0.2s;" onmouseover="this.style.color='#ff4fa7'" onmouseout="this.style.color='#aaa'">&times;</span>
+        
+        <h3 id="modalTitle" style="margin-top: 0; font-size: 1.8rem; color: #fff; border-bottom: 1px solid rgba(255,255,255,0.1); padding-bottom: 15px; margin-bottom: 20px;">Add New Event</h3>
+        
+        <form id="eventForm" onsubmit="saveEvent(event)">
+            <input type="hidden" id="eventIdInput">
+            
+            <label style="color: #ccc; font-size: 0.9rem; margin-top: 10px; display: block;">Event Title</label>
+            <input type="text" id="eventTitle" placeholder="e.g. Vibe Coding" required style="padding: 10px; margin: 5px 0 15px 0;">
+            
+            <label style="color: #ccc; font-size: 0.9rem; margin-top: 5px; display: block;">Description</label>
+            <textarea id="eventDescription" placeholder="Explain what the event is about..." required style="width: 100%; min-height: 100px; padding: 12px; border-radius: 12px; border: 1px solid rgba(255,255,255,0.08); background: #1E293B; color: white; outline: none; margin: 5px 0 15px 0; font-family: inherit; font-size: 0.95rem; resize: vertical; box-sizing: border-box;"></textarea>
+            
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px;">
+                <div>
+                    <label style="color: #ccc; font-size: 0.9rem; display: block;">Category</label>
+                    <select id="eventCategory" required style="padding: 10px; margin: 5px 0 15px 0; box-sizing: border-box;">
+                        <option value="Technical">Technical</option>
+                        <option value="Non-Technical">Non-Technical</option>
+                    </select>
+                </div>
+                <div>
+                    <label style="color: #ccc; font-size: 0.9rem; display: block;">Venue</label>
+                    <input type="text" id="eventVenue" placeholder="e.g. CSE Lab 3" required style="padding: 10px; margin: 5px 0 15px 0; box-sizing: border-box;">
+                </div>
+            </div>
+            
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px;">
+                <div>
+                    <label style="color: #ccc; font-size: 0.9rem; display: block;">Date</label>
+                    <input type="date" id="eventDate" required style="padding: 10px; margin: 5px 0 15px 0; box-sizing: border-box;">
+                </div>
+                <div>
+                    <label style="color: #ccc; font-size: 0.9rem; display: block;">Time</label>
+                    <input type="time" id="eventTime" required style="padding: 10px; margin: 5px 0 15px 0; box-sizing: border-box;">
+                </div>
+            </div>
+            
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px;">
+                <div>
+                    <label style="color: #ccc; font-size: 0.9rem; display: block;">Fee (₹)</label>
+                    <input type="number" id="eventFee" placeholder="e.g. 200" min="0" required style="padding: 10px; margin: 5px 0 15px 0; box-sizing: border-box;">
+                </div>
+                <div>
+                    <label style="color: #ccc; font-size: 0.9rem; display: block;">Max Participants</label>
+                    <input type="number" id="eventMaxSeats" placeholder="e.g. 100" min="1" required style="padding: 10px; margin: 5px 0 15px 0; box-sizing: border-box;">
+                </div>
+            </div>
+
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 15px;">
+                <div>
+                    <label style="color: #ccc; font-size: 0.9rem; display: block;">Status</label>
+                    <select id="eventStatus" required style="padding: 10px; margin: 5px 0 15px 0; box-sizing: border-box;">
+                        <option value="OPEN">OPEN</option>
+                        <option value="CLOSED">CLOSED</option>
+                    </select>
+                </div>
+                <div>
+                    <label style="color: #ccc; font-size: 0.9rem; display: block;">Image Filename (optional)</label>
+                    <input type="text" id="eventImage" placeholder="e.g. images/vibecoding.jpg" style="padding: 10px; margin: 5px 0 15px 0; box-sizing: border-box;">
+                </div>
+            </div>
+            
+            <div style="display: flex; gap: 15px; margin-top: 25px;">
+                <button type="submit" style="flex: 1; margin: 0; padding: 12px; font-size: 1rem; border-radius: 8px; background: linear-gradient(45deg, #ff4fa7, #ff758c); border: none; font-weight: bold; cursor: pointer; color: white;">
+                    <i class="fas fa-save"></i> Save Event
+                </button>
+                <button type="button" onclick="closeEventModal()" style="flex: 1; margin: 0; padding: 12px; font-size: 1rem; border-radius: 8px; background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1); font-weight: bold; cursor: pointer; color: #ccc;">
+                    Cancel
+                </button>
+            </div>
+        </form>
+    </div>
+</div>
+
+<script src="admin.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,43 @@
+<!-- Login Form -->
+  <link rel="stylesheet" href="login.css">
+
+<img src="images/login_img.jpeg" width="1000"
+     height="550"> >
+<div id="loginForm">
+
+    <input type="text" id="username" placeholder="Email">
+
+    <input type="password" id="password" placeholder="Password">
+
+    <button onclick="login()">Login</button>
+
+    <p>
+        Don't have an account?
+        <a href="#" onclick="showSignup()">Sign Up</a>
+    </p>
+
+</div>
+
+<!-- Sign Up Form -->
+<div id="signupForm" style="display:none;">
+
+    <input type="text" id="fullName" placeholder="Full Name">
+
+    <input type="email" id="email" placeholder="Email">
+
+    <input type="text" id="newUsername" placeholder="Username">
+
+    <input type="password" id="newPassword" placeholder="Password">
+
+    <input type="password" id="confirmPassword" placeholder="Confirm Password">
+
+    <button onclick="signup()">Create Account</button>
+
+    <p>
+        Already have an account?
+        <a href="#" onclick="showLogin()">Login</a>
+    </p>
+
+</div>
+
+<script src="login.js"></script>

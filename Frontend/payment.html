@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Payment | EUPHORIA 2K27</title>
+
+<link rel="stylesheet" href="script.css">
+
+
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<header>
+
+<nav class="navbar">
+
+<h2>EUPHORIA 2K27</h2>
+
+<ul>
+
+<li><a href="index.html">Home</a></li>
+
+<li><a href="registration.html">Registration</a></li>
+
+<li><a href="#contact">Contact</a></li>
+
+</ul>
+
+</nav>
+
+</header>
+
+<section class="event-section">
+
+<h1 align="center">Payment Gateway</h1>
+
+<p align="center">
+
+Complete your payment to confirm your event registration.
+
+</p>
+
+<form id="paymentForm">
+
+<label>Student Name</label>
+
+<input type="text" id="studentName" readonly>
+
+<label>Selected Event</label>
+
+<input type="text" id="eventName" readonly>
+
+<label>Registration Fee</label>
+
+<input type="text" id="amount" readonly>
+
+<label>Select Payment Method</label>
+
+<select id="paymentMethod">
+    <h2 align="center">Choose Payment Option</h2>
+
+<div class="payment-options">
+
+<div class="payment-card">
+
+<img src="images/gpay.png">
+
+<p>Google Pay</p>
+
+</div>
+
+<div class="payment-card">
+
+<img src="images/phonepe.png">
+
+<p>PhonePe</p>
+
+</div>
+
+<div class="payment-card">
+
+<img src="images/paytm.png">
+
+<p>Paytm</p>
+
+</div>
+
+</div>
+
+<div class="qr-box">
+
+<h3>Scan QR Code</h3>
+
+<img src="images/qr.png" alt="QR Code">
+
+</div>
+
+<option>UPI</option>
+
+<option>Credit Card</option>
+
+<option>Debit Card</option>
+
+<option>Net Banking</option>
+
+</select>
+
+<label>UPI ID / Card Number</label>
+
+<input type="text"
+id="paymentDetails"
+placeholder="Enter UPI ID or Card Number"
+required>
+
+<br><br>
+
+<button type="button" onclick="payNow()">
+    Pay Now
+</button>
+
+<button type="reset">
+
+Cancel
+
+</button>
+
+</form>
+
+</section>
+<!-- Contact Section -->
+
+<section id="contact" class="event-section">
+
+    <h2>Contact Us</h2>
+
+    <div class="card-container">
+
+        <div class="card">
+
+            <i class="fas fa-map-marker-alt fa-3x"></i>
+
+            <h3>Venue</h3>
+
+            <p>
+
+                <a href="https://maps.google.com/?q=VIT+Vellore" target="_blank">
+
+                    VIT Vellore, Tamil Nadu
+
+                </a>
+
+            </p>
+
+        </div>
+
+        <div class="card">
+
+            <i class="fas fa-phone fa-3x"></i>
+
+            <h3>Phone</h3>
+
+            <p>
+
+                <a href="tel:+919876543210">
+
+                    +91 98765 43210
+
+                </a>
+
+            </p>
+
+        </div>
+
+        <div class="card">
+
+            <i class="fas fa-envelope fa-3x"></i>
+
+            <h3>Email</h3>
+
+            <p>
+
+                <a href="mailto:euphoria2k27@vit.ac.in">
+
+                    euphoria2k27@vit.ac.in
+
+                </a>
+
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Footer -->
+
+<footer>
+
+    <div class="footer-container">
+
+        <h2>EUPHORIA 2K27</h2>
+
+        <p>
+
+            Organized by the Department of Computer Science and Engineering
+
+        </p>
+
+        <p>
+
+            VIT Vellore, Tamil Nadu
+
+        </p>
+
+        <p>
+
+            🌐
+
+            <a href="https://vit.ac.in/" target="_blank">
+
+                Visit Official VIT Website
+
+            </a>
+
+        </p>
+
+        <div class="social-icons">
+
+            <a href="https://www.facebook.com/VITuniversity/" target="_blank">
+
+                <i class="fab fa-facebook"></i>
+
+            </a>
+
+            <a href="https://www.instagram.com/vellore_vit/" target="_blank">
+
+                <i class="fab fa-instagram"></i>
+
+            </a>
+
+            <a href="https://www.linkedin.com/school/vellore-institute-of-technology/" target="_blank">
+
+                <i class="fab fa-linkedin"></i>
+
+            </a>
+
+            <a href="https://www.youtube.com/@VITUniversity" target="_blank">
+
+                <i class="fab fa-youtube"></i>
+
+            </a>
+
+        </div>
+
+        <hr>
+
+        <p>
+
+            © 2027 EUPHORIA 2K27 | All Rights Reserved.
+
+        </p>
+
+    </div>
+
+</footer>
+
+<!-- JavaScript -->
+
+<script src="payment.js"></script>
+
+</body>
+
+</html>

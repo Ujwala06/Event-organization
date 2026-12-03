@@ -1,0 +1,778 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>EUPHORIA 2K27 | College Event Management Portal</title>
+
+    <link rel="stylesheet" href="script.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+<script src="script.js"></script>
+</head>
+
+<body>
+
+<!-- ================= NAVIGATION ================= -->
+
+<nav>
+
+    <div class="logo">
+        <i class="fa-solid fa-graduation-cap"></i>
+        EUPHORIA 2K27
+    </div>
+
+    <ul id="nav-links">
+
+        <li><a href="#home">Home</a></li>
+
+        <li><a href="#about">About</a></li>
+
+        <li><a href="#technical">Technical Events</a></li>
+
+        <li><a href="#nontechnical">Non Technical</a></li>
+
+        <li><a href="#contact">Contact</a></li>
+
+        <li id="auth-nav"><a href="login.html">Login</a></li>
+
+    </ul>
+
+   
+</nav>
+
+<!-- ================= HERO SECTION ================= -->
+
+<section class="hero" id="home">
+
+<div class="hero-content">
+
+<h1>
+
+EUPHORIA 2K27
+
+</h1>
+
+<h2>
+
+Organized by the Department of Computer Science and Engineering
+
+</h2>
+
+<h3>
+
+VIT Vellore
+
+</h3>
+
+<p>
+
+EUPHORIA 2K27 is a One-Day National Level Technical Symposium
+bringing together students from different colleges to
+showcase their technical knowledge, creativity,
+innovation and teamwork through exciting competitions.
+
+</p>
+
+<div class="hero-buttons">
+
+<a href="#technical" class="btn">
+
+Explore Events
+
+</a>
+
+<a href="registration.html">
+    <button class="hero-btn">Register Now</button>
+
+</a>
+
+</div>
+
+</div>
+
+<div class="hero-image">
+
+</div>
+
+</section>
+
+<!-- ================= STUDENT DASHBOARD SECTION ================= -->
+<section id="my-registrations" class="event-section" style="display: none; padding: 40px 20px; background: rgba(255, 255, 255, 0.03); border-radius: 16px; margin: 40px auto; max-width: 1200px; box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3); border: 1px solid rgba(255, 255, 255, 0.05);">
+    <h2 align="center" style="font-size: 2.5rem; margin-bottom: 10px; color: #fff; text-shadow: 0 0 10px rgba(255, 79, 167, 0.3);">
+        <i class="fa-solid fa-clipboard-list" style="color: #ff4fa7;"></i> My Dashboard
+    </h2>
+    <p align="center" style="color: #ccc; margin-bottom: 30px; font-size: 1.1rem;">Track your registered events, venue details, and payment status.</p>
+    <div class="registration-grid" id="registrations-container" style="display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 25px;">
+        <!-- Dynamically populated registrations -->
+    </div>
+</section>
+
+<!-- ================= ABOUT SECTION ================= -->
+
+<section id="about">
+
+<h2>
+
+About EUPHORIA 2K27
+
+</h2>
+
+<div class="about-container">
+
+<div class="index-image">
+
+<img src="images/index.jpeg"
+alt="About Symposium">
+
+</div>
+
+<div class="index-content">
+
+<p>
+
+EUPHORIA 2K27 is the flagship symposium of the
+Department of Computer Science and Engineering,
+VIT Vellore.
+
+</p>
+
+<p>
+
+This national-level symposium provides an excellent
+platform for students to exhibit their technical skills,
+creative thinking and problem-solving abilities.
+
+</p>
+
+<p>
+
+Participants can compete in exciting technical
+and non-technical events while interacting
+with students from reputed institutions.
+
+</p>
+
+<div class="about-boxes">
+
+<div class="box">
+
+<h3>500+</h3>
+
+<p>Participants</p>
+
+</div>
+
+<div class="box">
+
+<h3>8</h3>
+
+<p>Events</p>
+
+</div>
+
+<div class="box">
+
+<h3>20+</h3>
+
+<p>Colleges</p>
+
+</div>
+
+<div class="box">
+
+<h3>₹50K+</h3>
+
+<p>Prize Pool</p>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= WHY PARTICIPATE ================= -->
+
+<section class="features">
+
+<h2>
+
+Why Participate?
+
+</h2>
+
+<div class="feature-container">
+
+<div class="feature-card">
+
+<i class="fa-solid fa-lightbulb"></i>
+
+<h3>
+
+Innovation
+
+</h3>
+
+<p>
+
+Showcase your innovative ideas and compete with talented students.
+
+</p>
+
+</div>
+
+<div class="feature-card">
+
+<i class="fa-solid fa-users"></i>
+
+<h3>
+
+Networking
+
+</h3>
+
+<p>
+
+Meet students, faculty members and industry experts.
+
+</p>
+
+</div>
+
+<div class="feature-card">
+
+<i class="fa-solid fa-trophy"></i>
+
+<h3>
+
+Exciting Prizes
+
+</h3>
+
+<p>
+
+Win certificates, cash prizes and exciting goodies.
+
+</p>
+
+</div>
+
+<div class="feature-card">
+
+<i class="fa-solid fa-laptop-code"></i>
+
+<h3>
+
+Learning
+
+</h3>
+
+<p>
+
+Improve your technical skills through challenging competitions.
+
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= TECHNICAL EVENTS START ================= -->
+
+<section id="technical">
+
+<h2>
+
+Technical Events
+
+</h2>
+
+<div class="event-container">
+    <!-- ================= TECHNICAL EVENT 1 ================= -->
+
+<div class="event-card">
+
+   
+
+    <h3>
+        <a href="projectexpo.html" class="event-link">
+            Project Expo
+        </a>
+    </h3>
+
+    <p>
+        Showcase your innovative ideas and compete with the best teams.
+    </p>
+
+    
+</div>
+
+<!-- ================= TECHNICAL EVENT 2 ================= -->
+
+<div class="event-card">
+
+
+    <h3>
+        <a href="vibecoding.html" class="event-link">
+            Vibe Coding
+        </a>
+    </h3>
+
+    <p>
+        Test your coding skills by solving challenging programming problems.
+    </p>
+
+    
+
+</div>
+
+<!-- ================= TECHNICAL EVENT 3 ================= -->
+
+<div class="event-card">
+
+   
+    <h3>
+        <a href="tickels.html" class="event-link">
+            Tickles
+        </a>
+    </h3>
+
+    <div class="event-content">
+
+        
+
+        <p>
+            Test your debugging, aptitude and technical knowledge
+            through fun coding rounds.
+        </p>
+
+        
+    
+
+    </div>
+
+</div>
+
+<!-- ================= TECHNICAL EVENT 4 ================= -->
+
+<div class="event-card">
+
+   
+    <h3>
+        <a href="ideathon.html" class="event-link">
+            Ideathon
+        </a>
+    </h3>
+
+    <div class="event-content">
+
+        
+
+        <p>
+            Pitch innovative startup ideas and solve real-world
+            problems creatively.
+        </p>
+
+        
+   
+
+    </div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= NON TECHNICAL EVENTS ================= -->
+
+<section id="nontechnical">
+
+<h2>
+
+Non-Technical Events
+
+</h2>
+
+<div class="event-container">
+
+<!-- EVENT 1 -->
+
+<div class="event-card">
+
+
+<h3>
+        <a href="bottlestorm.html" class="event-link">
+            BottleStorm
+        </a>
+    </h3>
+
+<div class="event-content">
+
+
+
+<p>
+
+A fun-filled challenge that tests balance,
+coordination and teamwork.
+
+</p>
+
+
+    
+
+</div>
+
+</div>
+
+<!-- EVENT 2 -->
+
+<div class="event-card">
+
+
+<h3>
+        <a href="moviemania.html" class="event-link">
+            Movie Mania
+        </a>
+    </h3>
+
+<div class="event-content">
+
+
+
+<p>
+
+Guess famous movies, dialogues and songs
+through exciting rounds.
+
+</p>
+
+
+    
+
+</div>
+
+</div>
+
+<!-- EVENT 3 -->
+
+<div class="event-card">
+
+
+<h3>
+        <a href="treasurehunt.html" class="event-link">
+            Treasure Hunt
+        </a>
+    </h3>
+
+<div class="event-content">
+
+
+
+<p>
+
+Solve clues, complete tasks and discover the
+hidden treasure before everyone else.
+
+</p>
+
+
+    
+</div>
+
+</div>
+
+<!-- EVENT 4 -->
+
+<div class="event-card">
+
+
+<h3>
+        <a href="esports.html" class="event-link">
+            E-Sports
+        </a>
+    </h3>
+
+<div class="event-content">
+
+
+<p>
+
+Battle against top gamers in competitive
+multiplayer tournaments.
+
+</p>
+
+
+    
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ================= GALLERY SECTION ================= -->
+
+<section id="gallery">
+
+    <h2>Event Preview</h2>
+
+    <div class="gallery-slider">
+
+        <img src="images/event1.jpeg" alt="Event 1">
+        <img src="images/event2.jpeg" alt="Event 2">
+        <img src="images/event3.jpeg" alt="Event 3">
+        <img src="images/event4.jpeg" alt="Event 4">
+        <img src="images/event5.jpeg" alt="Event 5">
+        <img src="images/event6.jpeg" alt="Event 6">
+        <img src="images/event7.jpeg" alt="Event 7">
+        <img src="images/event8.jpeg" alt="Event 8">
+        <img src="images/event9.jpeg" alt="Event 9">
+        <img src="images/event10.jpeg" alt="Event 10">
+        <img src="images/event11.jpeg" alt="Event 11">
+
+    </div>
+
+</section>
+<!-- ================= EVENT SCHEDULE ================= -->
+<table>
+
+    <tr>
+        <th>Time</th>
+        <th>Event</th>
+        <th>Venue</th>
+    </tr>
+
+    <!-- Opening Ceremony -->
+    <tr>
+        <td>09:00 AM - 09:45 AM</td>
+        <td>Inauguration Ceremony</td>
+        <td>Main Auditorium</td>
+    </tr>
+
+    <!-- Technical Session 1 -->
+    <tr>
+        <td>10:00 AM - 11:30 AM</td>
+        <td>Project Expo</td>
+        <td>Lab Block A</td>
+    </tr>
+
+    <tr>
+        <td>10:00 AM - 11:30 AM</td>
+        <td>Ideathon</td>
+        <td>Seminar Hall</td>
+    </tr>
+
+    <!-- Tea Break -->
+    <tr>
+        <td>11:30 AM - 11:45 AM</td>
+        <td>Tea Break</td>
+        <td>Food Court</td>
+    </tr>
+
+    <!-- Technical Session 2 -->
+    <tr>
+        <td>11:45 AM - 01:15 PM</td>
+        <td>Vibe Coding</td>
+        <td>Computer Lab 2</td>
+    </tr>
+
+    <tr>
+        <td>11:45 AM - 01:15 PM</td>
+        <td>Tickles (Technical Quiz)</td>
+        <td>Computer Lab 1</td>
+    </tr>
+
+    <!-- Lunch -->
+    <tr>
+        <td>01:15 PM - 02:00 PM</td>
+        <td>Lunch Break</td>
+        <td>Food Court</td>
+    </tr>
+
+    <!-- Non-Technical Session 1 -->
+    <tr>
+        <td>02:00 PM - 03:30 PM</td>
+        <td>Bottle Storm</td>
+        <td>Open Ground</td>
+    </tr>
+
+    <tr>
+        <td>02:00 PM - 03:30 PM</td>
+        <td>Movie Mania</td>
+        <td>Seminar Hall</td>
+    </tr>
+
+    <!-- Non-Technical Session 2 -->
+    <tr>
+        <td>03:45 PM - 05:15 PM</td>
+        <td>Treasure Hunt</td>
+        <td>Entire Campus</td>
+    </tr>
+
+    <tr>
+        <td>03:45 PM - 05:15 PM</td>
+        <td>E-Sports</td>
+        <td>Gaming Arena / Computer Lab</td>
+    </tr>
+
+    <!-- Closing -->
+    <tr>
+        <td>05:30 PM - 06:00 PM</td>
+        <td>Prize Distribution Ceremony</td>
+        <td>Main Auditorium</td>
+    </tr>
+
+    <tr>
+        <td>06:00 PM - 06:15 PM</td>
+        <td>Vote of Thanks</td>
+        <td>Main Auditorium</td>
+    </tr>
+
+</table>
+
+<!-- ================= CONTACT SECTION ================= -->
+
+<section id="contact">
+
+    <h2>Contact Us</h2>
+
+    <div class="contact-container">
+
+        <div class="contact-card">
+
+            <i class="fa-solid fa-location-dot"></i>
+
+            <h3>Venue</h3>
+
+            <p>
+                Department of Computer Science and Engineering<br>
+                VIT Vellore, Tamil Nadu
+                <p>
+                  <a href="https://maps.google.com/?q=VIT+Vellore"
+                   target="_blank">
+                  📍 Department of Computer Science and Engineering,
+                  VIT Vellore
+                  </a>
+               </p>
+            </p>
+
+        </div>
+
+        <div class="contact-card">
+
+            <i class="fa-solid fa-phone"></i>
+
+            <h3>Phone</h3>
+
+            <p>
+               <a href="tel:+919876543210">
+                   📞 +91 98765 43210
+              </a>
+          </p>
+        </div>
+
+        <div class="contact-card">
+
+            <i class="fa-solid fa-envelope"></i>
+
+            <h3>Email</h3>
+
+            <p>
+                <a href="mailto:euphoria2k27@vit.ac.in">
+                ✉ euphoria2k27@vit.ac.in
+                </a>
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+
+<!-- ================= FOOTER ================= -->
+
+<<footer>
+
+    <div class="footer-container">
+
+        <h2>EUPHORIA 2K27</h2>
+
+        <p>
+            Organized by the Department of Computer Science and Engineering
+        </p>
+
+        <p>
+            VIT Vellore, Tamil Nadu
+        </p>
+
+        <p>
+            🌐
+            <a href="https://vit.ac.in/" target="_blank">
+                Visit Official VIT Website
+            </a>
+        </p>
+
+        <div class="social-icons">
+
+            <!-- Facebook -->
+            <a href="https://www.facebook.com/VITuniversity/" target="_blank" title="Facebook">
+                <i class="fab fa-facebook"></i>
+            </a>
+
+            <!-- Instagram -->
+            <a href="https://www.instagram.com/vellore_vit/" target="_blank" title="Instagram">
+                <i class="fab fa-instagram"></i>
+            </a>
+
+            <!-- LinkedIn -->
+            <a href="https://www.linkedin.com/school/vellore-institute-of-technology/" target="_blank" title="LinkedIn">
+                <i class="fab fa-linkedin"></i>
+            </a>
+
+            <!-- YouTube -->
+            <a href="https://www.youtube.com/@vituniversityvellore/" target="_blank" title="YouTube">
+                <i class="fab fa-youtube"></i>
+            </a>
+
+        </div>
+
+        <hr>
+
+        <p>
+            © 2027 EUPHORIA 2K27 | All Rights Reserved.
+        </p>
+
+    </div>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
